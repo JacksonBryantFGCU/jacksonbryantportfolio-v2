@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { User, FolderOpen, Briefcase, Mail, FileText } from "lucide-react";
-import resumePDF from "/jackson-bryant-resume-fall-2026.pdf";
+import resumePDF from "/jackson-bryant-resume-spring-2027.pdf";
+import Logo from "../Logo";
 
 // Desktop nav items
 const desktopNavItems = [
@@ -85,13 +86,7 @@ export default function Navbar() {
             className="flex items-center hover:opacity-80 transition-opacity duration-300"
             aria-label="Back to top"
           >
-            <img
-              src="/images/logo-64.webp"
-              alt=""
-              width={28}
-              height={28}
-              className="h-7 w-auto"
-            />
+            <Logo className="h-8 w-auto text-text" />
           </a>
 
           {desktopNavItems.map((item) => {
@@ -133,7 +128,7 @@ export default function Navbar() {
         {/* Resume Button - Outside pill */}
         <a
           href={resumePDF}
-          download="Jackson Bryant Resume Fall 2026.pdf"
+          download="Jackson Bryant Resume Spring 2027.pdf"
           className="btn-primary px-4 py-2"
           data-magnetic
         >
@@ -181,7 +176,7 @@ export default function Navbar() {
           {/* Resume: always one tap away */}
           <a
             href={resumePDF}
-            download="Jackson Bryant Resume Fall 2026.pdf"
+            download="Jackson Bryant Resume Spring 2027.pdf"
             className="ml-1 flex flex-col items-center gap-0.5 rounded-full bg-accent px-4 py-2 text-white"
           >
             <FileText size={18} aria-hidden="true" />

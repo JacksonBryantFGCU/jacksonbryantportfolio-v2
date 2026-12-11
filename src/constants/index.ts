@@ -221,7 +221,7 @@ export const ABOUT = {
 };
 
 export const CORE_STACK: Record<string, string[]> = {
-  Languages: ["TypeScript", "JavaScript", "Python", "SQL", "C++"],
+  Languages: ["TypeScript", "JavaScript", "Python", "SQL"],
   Frontend: ["React", "Next.js", "Tailwind CSS"],
   Backend: ["Node.js", "Express", "PostgreSQL", "Supabase"],
   Testing: ["Vitest", "Playwright"],
