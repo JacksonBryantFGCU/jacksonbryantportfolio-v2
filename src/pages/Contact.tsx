@@ -1,10 +1,8 @@
 import { useState } from "react";
 import { ArrowUpRight, Check, Copy } from "lucide-react";
-import resumePDF from "/jackson-bryant-resume-fall-2026.pdf";
+import resumePDF from "/jackson-bryant-resume-spring-2027.pdf";
 
 const EMAIL = "jackbryant5589@gmail.com";
-
-const TICKER = ["Software engineering internships", "Freelance websites", "Full-stack apps", "Based in Fort Myers, FL", "Let's talk"];
 
 const LINKS = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/jacksonbryant-dev" },
@@ -25,24 +23,8 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" aria-labelledby="contact-title" className="relative pt-12 md:pt-20 pb-32 md:pb-10">
-      {/* Ticker: two identical copies scroll left forever; decorative, so hidden from screen readers */}
-      <div aria-hidden="true" className="overflow-hidden border-y border-line bg-ink/60 py-5 backdrop-blur-sm">
-        <div className="marquee-track flex w-max">
-          {[0, 1].map((copy) => (
-            <div key={copy} className="flex shrink-0 items-center">
-              {TICKER.map((item) => (
-                <span key={item} className="flex items-center font-display text-2xl md:text-4xl font-semibold tracking-tight">
-                  <span className="px-8">{item}</span>
-                  <span className="text-scan text-xl">✦</span>
-                </span>
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div className="container-page pt-24 md:pt-36">
+    <section id="contact" aria-labelledby="contact-title" className="relative border-t border-line pt-24 md:pt-36 pb-32 md:pb-10">
+      <div className="container-page">
         <p className="label flex items-center gap-3" data-reveal>
           <span className="text-scan">[05]</span>
           <span className="h-px w-10 bg-line" aria-hidden="true" />
@@ -104,7 +86,7 @@ export default function Contact() {
             <li className="border-b border-line">
               <a
                 href={resumePDF}
-                download="Jackson Bryant Resume Fall 2026.pdf"
+                download="Jackson Bryant Resume Spring 2027.pdf"
                 className="group flex items-center justify-between py-4 text-lg transition-colors duration-200 hover:text-scan"
               >
                 Resume (PDF)

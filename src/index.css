@@ -197,17 +197,6 @@ section[id] {
     }
 }
 
-/* Endless ticker in the contact section; two copies of the text make the loop seamless */
-@keyframes marquee {
-    to {
-        transform: translateX(-50%);
-    }
-}
-
-.marquee-track {
-    animation: marquee 40s linear infinite;
-}
-
 /* Respect the OS "reduce motion" setting */
 @media (prefers-reduced-motion: reduce) {
     *,
@@ -216,10 +205,6 @@ section[id] {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
-    }
-
-    .marquee-track {
-        animation: none;
     }
 }
 

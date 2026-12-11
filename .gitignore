@@ -24,3 +24,6 @@ dist-server
 *.sln
 *.sw?
 *.tsbuildinfo
+
+# Files Claude sent in chat (not part of the site)
+Claude outputs/
